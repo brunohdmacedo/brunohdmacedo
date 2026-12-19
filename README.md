@@ -48,8 +48,8 @@ My goal is to integrate physics, mathematics, computation, and artificial intell
 
 <a href="https://brunohdmacedo.tech/brumare/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brunohdmacedo/brumare/main/assets/brumare-logo-escuro.png"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brunohdmacedo/brumare/main/assets/brumare-logo-claro.png"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/brunohdmacedo/brumare/blob/main/assets/brumare-logo-escuro.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/brunohdmacedo/brumare/blob/main/assets/brumare-logo-claro.png"/>
   <img src="https://raw.githubusercontent.com/brunohdmacedo/brumare/main/assets/brumare-logo-claro.png" alt="BrUMaRe" width="420"/>
 </picture>
 </a>
